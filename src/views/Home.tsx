@@ -3,7 +3,8 @@ import { useTypewriter } from "../hooks/useTypewriter";
 
 const name = "Hunter Jerochim";
 const LINKEDIN = "https://www.linkedin.com/in/hunter-jerochim-58b359420/";
-const RESUME = "/hunterResume.pdf";
+// Change the version whenever the PDF changes, so browsers skip their saved copy.
+const RESUME = "/hunterResume.pdf?v=2026-12";
 const GITHUB = "https://github.com/HunterJerochim";
 
 const Home = () => {
