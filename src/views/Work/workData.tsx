@@ -1,6 +1,6 @@
 export const workData = [
   {
-    title: "Software Engineer (Contributor)",
+    title: "Full-Stack Engineer",
     number: "01",
     link: "https://alt.church/",
     company: "Alt",
